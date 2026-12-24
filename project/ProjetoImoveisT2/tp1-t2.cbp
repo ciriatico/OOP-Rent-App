@@ -21,16 +21,17 @@
 		</Build>
 		<Compiler>
 			<Add option="-Wall" />
+			<Add directory="./windows" />
 		</Compiler>
 		<Linker>
-			<Add library="./pdcurses.a" />
-			<Add library="./sqlite3.o" />
+			<Add library="./windows/pdcurses.a" />
+			<Add library="./windows/sqlite3.o" />
 		</Linker>
 		<Unit filename="controladorasapresentacao.cpp" />
 		<Unit filename="controladorasapresentacao.h" />
 		<Unit filename="controladorasservico.cpp" />
 		<Unit filename="controladorasservico.h" />
-		<Unit filename="curses.h" />
+		<Unit filename="windows/curses.h" />
 		<Unit filename="dominios.cpp" />
 		<Unit filename="dominios.h" />
 		<Unit filename="entidades.cpp">
@@ -41,7 +42,7 @@
 		</Unit>
 		<Unit filename="interfaces.h" />
 		<Unit filename="main.cpp" />
-		<Unit filename="sqlite3.h" />
+		<Unit filename="windows/sqlite3.h" />
 		<Extensions />
 	</Project>
 </CodeBlocks_project_file>
