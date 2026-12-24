@@ -29,7 +29,19 @@ O teste fumaça compreende cada uma das funcionalidades do sistema, resultando e
 
 ## Compilação
 
-O projeto foi desenvolvido no ambiente Code::Blocks. Portanto, sua execução depende que o programa seja compilado nesse ambiente. A compilação deve ser feita a partir do arquivo tp1-t2.cbp.
+### Linux e macOS
+
+Requer `g++`, `make`, ncurses e SQLite. No Debian/Ubuntu:
+
+```bash
+sudo apt install g++ make libncurses-dev libsqlite3-dev
+cd project/ProjetoImoveisT2
+make run
+```
+
+### Windows
+
+Abra `project/ProjetoImoveisT2/tp1-t2.cbp` no Code::Blocks, ambiente em que o projeto foi desenvolvido, e compile. As bibliotecas necessárias estão na pasta `windows`. Também há um executável pronto em `bin/Release`.
 
 ## Interface com usuário
 
@@ -45,3 +57,11 @@ Abaixo, capturas de algumas telas do programa.
 
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
+
+---
+
+> **Sobre esta versão:** o projeto original foi feito sem IA. Em 24/12/2026, o repositório foi revitalizado com auxílio de IA (Claude). [Ver a versão original](https://github.com/ciriatico/OOP-Rent-App/tree/v1.0.0).
+>
+> O que a IA fez:
+> - Fez o projeto compilar no Linux, com `Makefile`. Antes, só compilava no Windows.
+> - Separou as bibliotecas de Windows na pasta `windows`. O projeto do Code::Blocks foi ajustado, mas não testado de novo no Windows.
